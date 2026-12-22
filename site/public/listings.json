@@ -1,6 +1,6 @@
 {
   "origin": "19127",
-  "generatedAt": "2026-12-22T03:21:07.650Z",
+  "generatedAt": "2026-12-22T17:34:41.066Z",
   "count": 18,
   "listings": [
     {
@@ -66,7 +66,7 @@
       "startTime": "19:38",
       "endTime": "20:24",
       "description": "Thank you for visiting our latest online sale hosted from our NEW office in Mantua! You read that right - we are moving and this sale is our first from our new spot - New Year, New Sale, New Home! But don't panic- we're not moving far. We're still in Mantua and even still on Route 45. We've just outgrown our current space and we're moving just up the road to a larger one. We hope you enjoy browsing this collection in our first sale from the new Treasure Me office as much as we enjoyed bringing it to you. As always, thank you for continuing your search with TME and happy bidding! This auction will run all through the holiday season, and will end on Tuesday, Jan. 5 starting at 7 pm with a Sunday, Jan. 10 pick-up day, from 10 am to 2 pm.",
-      "imageCount": 2649,
+      "imageCount": 2637,
       "imageUrl": "https://eso-cdn.tlcdn.workers.dev/s-2471057-o4h4qm0mbefkps9c.jpg"
     },
     {
@@ -233,9 +233,9 @@
       "city": "Southampton",
       "state": "PA",
       "zip": "18966",
-      "lat": 40.191365742544015,
-      "lng": -75.02458700960611,
-      "distanceMi": 15.6,
+      "lat": 40.1921382901545,
+      "lng": -75.02042399039388,
+      "distanceMi": 15.8,
       "saleType": "estate",
       "startDate": "2027-01-02",
       "endDate": "2027-01-03",
@@ -255,9 +255,9 @@
       "city": "Trenton",
       "state": "NJ",
       "zip": "08610",
-      "lat": 40.19177015278476,
-      "lng": -74.70674928834099,
-      "distanceMi": 29.7,
+      "lat": 40.191554558102766,
+      "lng": -74.71090055642047,
+      "distanceMi": 29.5,
       "saleType": "estate",
       "startDate": "2027-01-02",
       "endDate": "2027-01-03",
@@ -387,8 +387,8 @@
       "city": "Mount Laurel",
       "state": "NJ",
       "zip": "08054",
-      "lat": 39.99359974096299,
-      "lng": -74.85789425763174,
+      "lat": 39.993653639633486,
+      "lng": -74.85750732135631,
       "distanceMi": 19.6,
       "saleType": "estate",
       "startDate": "2027-02-13",
